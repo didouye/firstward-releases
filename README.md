@@ -1,2 +1,3 @@
 # firstward-releases
-Firstward — téléchargements, mises à jour et site firstward.app
+
+Téléchargements, flux de mises à jour (Sparkle) et site [firstward.app](https://firstward.app) de Firstward.
